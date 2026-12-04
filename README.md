@@ -10,9 +10,19 @@ Cliente de escritorio de toDus para Windows. La aplicacion se distribuye **unica
 
 La app comprueba automaticamente `Daro-IR/todus-desktop` al iniciar y desde **Ajustes > Buscar actualizaciones**. Los instaladores y el manifiesto `latest.yml` se publican en Releases.
 
+## Novedades de 1.1.2
+
+- **Chat personal:** sala fija "Mensajes guardados", busqueda dentro del chat y separador de no leidos.
+- **Modo peticion:** pantalla independiente "Peticiones" con Aceptar, Rechazar y Bloquear.
+- **Libreta de contactos:** alta, edicion, busqueda normalizada y sincronizacion del roster.
+- **Menciones `@` en grupos:** lista de miembros, filtro, navegacion por teclado e insercion.
+- **FoxBot (grupos):** moderacion con `/promover`, `/degradar`, `/expulsar` y `/kick` verificados. Los comandos no disponibles en toDus permanecen desactivados y lo indican.
+- **Licencia y prueba vinculadas al equipo:** el canje queda firmado con HMAC-SHA256 derivado del equipo; copiar la licencia a otro PC no la activa. Si el recibo no se puede guardar, la prueba no se concede.
+- **Correcciones de fiabilidad:** cola saliente persistente, llamadas entrantes antiguas y programacion por ventanas horarias.
+
 ## Fox Premium
 
-- Licencia sin conexion de 30 dias, con prueba automatica de 10 dias en la primera instalacion.
+- Licencia sin conexion de 30 dias. La prueba de 10 dias **la activa el usuario** (no es automatica) y es unica por telefono y equipo.
 - Compra dentro de la app con QR de Transfermovil y EnZona, y canje manual o automatico del codigo.
 - **Cola de transferencias** persistente: hasta 2 subidas y 2 descargas a la vez, con reintentos.
 - Arrastrar archivos al chat y fragmentacion automatica en zip de hasta 145 MB con verificacion SHA-256.
@@ -20,7 +30,7 @@ La app comprueba automaticamente `Daro-IR/todus-desktop` al iniciar y desde **Aj
 - **Listas .txt compartibles**: selecciona algunas o todas las subidas y genera un `.txt` con nombre, tamano, SHA-256 y enlaces; guardalo o compartelo por toDus.
 - **Importar listas**: el gestor de descargas interpreta el formato nuevo, el antiguo `tdf_partes=1` y listas simples de URLs.
 
-Sin Fox Premium la app sigue funcionando con normalidad: solo se bloquean esas tres funciones.
+Sin Fox Premium la app sigue funcionando con normalidad: solo se bloquean esas funciones premium.
 
 Las URLs de las listas son enlaces firmados del servidor de toDus y pueden caducar; genera una lista nueva si dejan de responder.
 
@@ -31,9 +41,18 @@ Las URLs de las listas son enlaces firmados del servidor de toDus y pueden caduc
 
 ## Estado
 
-- Version actual: **1.1.0**
+- Version actual: **1.1.2**
 - Plataforma: Windows x64 (instalador NSIS)
 - Icono: toDusFox
+- El instalador no esta firmado digitalmente: Windows puede mostrar un aviso de SmartScreen.
+
+## Verificacion
+
+SHA-256 del instalador 1.1.2:
+
+```
+C16D398FC8263155F0D8EFCA5EC4869D0B690195EFE1A2FAF3AF471BD494F125
+```
 
 ---
 
