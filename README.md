@@ -10,6 +10,8 @@ Cliente de escritorio de toDus para Windows. La aplicacion se distribuye **unica
 
 La app comprueba automaticamente `Daro-IR/todus-desktop` al iniciar y desde **Ajustes > Buscar actualizaciones**. Los instaladores y el manifiesto `latest.yml` se publican en Releases.
 
+**Si tienes 1.1.1:** instala manualmente 1.1.2 una vez. El instalador 1.1.1 no incluye `app-update.yml` y su autoactualizacion falla; desde 1.1.2 la actualizacion automatica funciona (verificada).
+
 ## Novedades de 1.1.2
 
 - **Chat personal:** sala fija "Mensajes guardados", busqueda dentro del chat y separador de no leidos.
