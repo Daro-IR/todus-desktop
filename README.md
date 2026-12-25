@@ -10,6 +10,11 @@ Cliente de escritorio de toDus para Windows. La aplicacion se distribuye **unica
 
 La app comprueba automaticamente `Daro-IR/todus-desktop` al iniciar y desde **Ajustes > Buscar actualizaciones**. Los instaladores y el manifiesto `latest.yml` se publican en Releases. Los usuarios de 1.1.2 o posterior pueden actualizar desde la propia app; si vienes de 1.1.1, instala manualmente una vez porque ese instalador no incluye `app-update.yml`.
 
+## Novedades de 1.1.4
+
+- **FoxBot - panel corregido:** el panel siempre queda dentro de la ventana, con la cabecera y el pie fijos, barra lateral de desplazamiento visible y boton fijo **Salir** arriba a la derecha. En ventanas estrechas usa toda la ventana si el area de trabajo no esta visible.
+- Incluye todas las novedades de 1.1.3.
+
 ## Novedades de 1.1.3
 
 - **Planes y codigos v3:** Premium (75 CUP, mascara 1), Proxy + Bot (40 CUP, mascara 2), General (100 CUP, mascara 3) y Completar a General (25 CUP, mascara 2). Los codigos v2 heredados se interpretan como Premium y los codigos v1 se rechazan desde el 31/12/2026 a las 00:00 UTC.
@@ -42,29 +47,29 @@ Las URLs de las listas son enlaces firmados del servidor de toDus y pueden caduc
 
 ## Estado
 
-- Version actual: **1.1.3**
+- Version actual: **1.1.4**
 - Plataforma: Windows x64 (instalador NSIS)
 - Icono: toDusFox
 - El instalador no esta firmado digitalmente: Windows puede mostrar un aviso de SmartScreen.
 
 ## Verificacion
 
-SHA-256 del instalador 1.1.3:
+SHA-256 del instalador 1.1.4:
 
 ```
-44C9A0FCFC055268FDB8224CB02155F495646CD94286268C8D3F35B923D184AE
+827F699708CB6AD503E79A3CAE0A3EA2155C6DE7605F65C54DDD0BBE0A591945
 ```
 
-SHA-256 del blockmap 1.1.3:
+SHA-256 del blockmap 1.1.4:
 
 ```
-BA4DD740F33430A52B1020472435E6D010BB3878F4730CDF001730A092CCF1DD
+13581445DD2CF8D27AA4D10B1E02982E9D33437DD569B22D41EF95889D75107E
 ```
 
-SHA-256 de `latest.yml` 1.1.3:
+SHA-256 de `latest.yml` 1.1.4:
 
 ```
-CED078D22801F56B1394B049741401DF5C241C1EA40168D0573E23BC5152AD68
+B30E5E369D07F5CCBFFECF2BCE8C235AF73132CACEE42A3B07176C608F0DA6D5
 ```
 
 ---
